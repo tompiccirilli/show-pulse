@@ -13916,5 +13916,20 @@
     "sensory": 2,
     "confidence": "Medium",
     "notes": "Common Sense Media (8+) notes scary moments, and parent reviews cite monsters, death, and child endangerment — hence high emotional intensity despite slow, autumnal, painterly scenes and a quiet folk soundtrack. Each chapter visits a new strange location, raising novelty; pacing is from general knowledge, not measured data."
+  },
+  {
+    "name": "Five Nights at Freddy's",
+    "platforms": ["Peacock", "Theaters"],
+    "genre": "Horror / Video Game Adaptation",
+    "ageMin": 13,
+    "ageMax": 17,
+    "speed": 5,
+    "emotional": 5,
+    "pacing": 5,
+    "novelty": 5,
+    "sensory": 5,
+    "confidence": "Medium",
+    "notes": "PG-13 horror film built on jump scares, stalking animatronics, and sustained dread; not a children's show and included here as a maximum-stimulation outlier to flag for parents rather than a typical database entry. General reputation, not independently verified against pacing data.",
+    "tags": []
   }
 ]
