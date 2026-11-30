@@ -13654,5 +13654,71 @@
     "sensory": 4,
     "confidence": "Medium",
     "notes": "Parent guides rate this YouTube series TV-Y7-FV and describe rapid frame-by-frame slapstick built on energetic music, classic cartoon sound effects, and a constant stream of doodle-based sight gags and meta twists. The relentless, loud, surprise-driven short format scores high on speed, pacing, novelty, and sensory for a High total; rated from content descriptions rather than measured scene data, hence Medium confidence."
+  },
+  {
+    "name": "Chico Bon Bon: Monkey with a Tool Belt",
+    "platforms": [
+      "Netflix"
+    ],
+    "genre": "Preschool STEM / Comedy",
+    "ageMin": 3,
+    "ageMax": 6,
+    "speed": 3,
+    "emotional": 2,
+    "pacing": 3,
+    "novelty": 3,
+    "sensory": 3,
+    "confidence": "Medium",
+    "notes": "Common Sense Media (age 4+, TV-G) describes 14-minute episodes of quirky characters, funny predicaments, and celebrity spoofs built around teamwork and engineering problem-solving with no real peril. Bright CGI and upbeat music land it mid-range; rated from the review description rather than measured scene data, hence Medium confidence."
+  },
+  {
+    "name": "Harriet the Spy",
+    "platforms": [
+      "Apple TV+"
+    ],
+    "genre": "Mystery / Coming-of-age",
+    "ageMin": 6,
+    "ageMax": 10,
+    "speed": 2,
+    "emotional": 2,
+    "pacing": 2,
+    "novelty": 3,
+    "sensory": 2,
+    "confidence": "Medium",
+    "notes": "Common Sense Media (age 6+, TV-G) notes only mild tension on Harriet's spy missions with no actual danger, and a gentle, character-driven adaptation. The leisurely narration-led rhythm and muted 1960s palette keep it low-key; rated from the review rather than measured scene data, hence Medium confidence."
+  },
+  {
+    "name": "Victor and Valentino",
+    "platforms": [
+      "Cartoon Network",
+      "Max"
+    ],
+    "genre": "Supernatural Comedy / Adventure",
+    "ageMin": 7,
+    "ageMax": 12,
+    "speed": 4,
+    "emotional": 4,
+    "pacing": 4,
+    "novelty": 4,
+    "sensory": 4,
+    "confidence": "Medium",
+    "notes": "Common Sense Media (age 7+) reports scary scenes in almost every 11-minute episode, painful crashes and falls, and a mood of adventure, humor, and chaos drawn from Latin American folklore monsters. The fast, loud, monster-driven energy scores High; rated from the review rather than measured scene data, hence Medium confidence."
+  },
+  {
+    "name": "Dog Loves Books",
+    "platforms": [
+      "CBeebies",
+      "BBC iPlayer"
+    ],
+    "genre": "Preschool Literacy / Gentle",
+    "ageMin": 2,
+    "ageMax": 5,
+    "speed": 1,
+    "emotional": 1,
+    "pacing": 1,
+    "novelty": 2,
+    "sensory": 1,
+    "confidence": "Medium",
+    "notes": "Common Sense Media and CBeebies describe a sweet, calm 7-8 minute literacy series in which Dog and Pug solve problems by stepping into a new book world each episode. The unhurried storytime rhythm and soft, quiet presentation score very low; rated from review descriptions rather than measured scene data, hence Medium confidence."
   }
 ]
