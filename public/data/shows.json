@@ -13785,5 +13785,71 @@
     "sensory": 3,
     "confidence": "High",
     "notes": "TV Tantrum explicitly rates Hamtaro's stimulation Medium (3/5): moderate pacing with regular scene changes, moderate sound effects and a mix of calm and exciting moments. Warm, friendship-focused hamster misadventures keep emotional spikes low."
+  },
+  {
+    "name": "Mighty Express",
+    "platforms": [
+      "Netflix"
+    ],
+    "genre": "Preschool / Vehicle Adventure",
+    "ageMin": 3,
+    "ageMax": 6,
+    "speed": 3,
+    "emotional": 3,
+    "pacing": 3,
+    "novelty": 2,
+    "sensory": 4,
+    "confidence": "Medium",
+    "notes": "Spin Master CGI train series from the makers of Paw Patrol, built on the same mission/problem-solving formula with bright saturated visuals and recurring rescue set pieces; Common Sense Media (3+) frames it as gentle preschool fun with social-emotional lessons. Per-factor scores are from the review's general description and the Paw Patrol-style format rather than measured pacing data, hence Medium confidence."
+  },
+  {
+    "name": "Looney Tunes Cartoons",
+    "platforms": [
+      "Max",
+      "Cartoon Network"
+    ],
+    "genre": "Slapstick Comedy / Shorts",
+    "ageMin": 6,
+    "ageMax": 12,
+    "speed": 5,
+    "emotional": 4,
+    "pacing": 5,
+    "novelty": 4,
+    "sensory": 4,
+    "confidence": "Medium",
+    "notes": "2020 reboot of short-form Tex Avery-style gags: Common Sense Media (7+) notes the physical gags and violence remain, and Movieguide describes graphic cartoon beatings and skeleton gags packed into rapid-fire shorts. Scores are inferred from these content descriptions rather than measured cut data, hence Medium confidence."
+  },
+  {
+    "name": "Martha Speaks",
+    "platforms": [
+      "PBS Kids"
+    ],
+    "genre": "Educational / Literacy Comedy",
+    "ageMin": 4,
+    "ageMax": 7,
+    "speed": 2,
+    "emotional": 2,
+    "pacing": 3,
+    "novelty": 3,
+    "sensory": 3,
+    "confidence": "Medium",
+    "notes": "Vocabulary-focused comedy about a talking dog; Common Sense Media (4+) calls it a fun vocabulary lesson, and the SF Chronicle notes target words are repeated through each story, keeping scenes dialogue-driven and low-stakes with simple 2D animation. Factor scores are from these general descriptions, not independently verified pacing data."
+  },
+  {
+    "name": "Moominvalley",
+    "platforms": [
+      "Sky Kids",
+      "NOW"
+    ],
+    "genre": "Fantasy / Gentle Adventure",
+    "ageMin": 5,
+    "ageMax": 10,
+    "speed": 2,
+    "emotional": 3,
+    "pacing": 2,
+    "novelty": 3,
+    "sensory": 2,
+    "confidence": "Medium",
+    "notes": "2019 CGI adaptation of Tove Jansson's Moomins with an unhurried, atmospheric style and soft palette; audience reviews highlight its melancholy and emotional honesty, which lifts the emotional score above typical calm shows. General reputation and audience commentary only — no Common Sense Media review or measured pacing data found."
   }
 ]
