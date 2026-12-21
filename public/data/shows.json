@@ -13851,5 +13851,70 @@
     "sensory": 2,
     "confidence": "Medium",
     "notes": "2019 CGI adaptation of Tove Jansson's Moomins with an unhurried, atmospheric style and soft palette; audience reviews highlight its melancholy and emotional honesty, which lifts the emotional score above typical calm shows. General reputation and audience commentary only — no Common Sense Media review or measured pacing data found."
+  },
+  {
+    "name": "Dragon Tales",
+    "platforms": [
+      "PBS Kids"
+    ],
+    "genre": "Fantasy / Preschool Social-Emotional",
+    "ageMin": 3,
+    "ageMax": 6,
+    "speed": 2,
+    "emotional": 2,
+    "pacing": 2,
+    "novelty": 3,
+    "sensory": 3,
+    "confidence": "Medium",
+    "notes": "Common Sense Media rates it 3+ and describes gentle, preschool-style 'everyday challenge' stories set in Dragon Land; the bright 2D palette and songs nudge sensory up slightly. Pacing scores are from general knowledge of the show, not independently verified scene-length data."
+  },
+  {
+    "name": "Lamput",
+    "platforms": [
+      "Cartoon Network",
+      "YouTube"
+    ],
+    "genre": "Slapstick / Non-dialogue Chase Comedy",
+    "ageMin": 5,
+    "ageMax": 10,
+    "speed": 5,
+    "emotional": 4,
+    "pacing": 5,
+    "novelty": 3,
+    "sensory": 4,
+    "confidence": "Medium",
+    "notes": "Common Sense Media (5+) describes dialogue-free slapstick shorts that frequently end in cartoon violence and are aired as quick filler with little time to process; constant chase-and-transform gags drive speed and pacing to the top. Cut speed is from general knowledge, not measured data."
+  },
+  {
+    "name": "Wolfboy and the Everything Factory",
+    "platforms": [
+      "Apple TV+"
+    ],
+    "genre": "Fantasy Adventure / Empathy",
+    "ageMin": 7,
+    "ageMax": 11,
+    "speed": 3,
+    "emotional": 3,
+    "pacing": 3,
+    "novelty": 4,
+    "sensory": 3,
+    "confidence": "Medium",
+    "notes": "Common Sense Media (8+) calls it a fantasy adventure with strong empathy lessons; the inventive underground factory world introduces new creatures and ideas each episode, raising novelty. Pacing and sensory scores are from general knowledge, not independently verified."
+  },
+  {
+    "name": "Over the Garden Wall",
+    "platforms": [
+      "Cartoon Network"
+    ],
+    "genre": "Fantasy / Folk Mystery Miniseries",
+    "ageMin": 8,
+    "ageMax": 14,
+    "speed": 2,
+    "emotional": 4,
+    "pacing": 2,
+    "novelty": 4,
+    "sensory": 2,
+    "confidence": "Medium",
+    "notes": "Common Sense Media (8+) notes scary moments, and parent reviews cite monsters, death, and child endangerment — hence high emotional intensity despite slow, autumnal, painterly scenes and a quiet folk soundtrack. Each chapter visits a new strange location, raising novelty; pacing is from general knowledge, not measured data."
   }
 ]
