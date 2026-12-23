@@ -18,74 +18,25 @@ const PAGE_TITLE = "Safe Screen Time Database";
 const CTA_LABEL = "Unlock Access";
 const CTA_LINK = "https://www.thedadvibes.com/offers/zyys5nzo/checkout?coupon_code=INTRO20";
 
-// Fixed-bottom promo bar, both versions. Shows a 24-hour countdown (from each
-// visitor's first visit, tracked in localStorage) pointing at the limited-offer
-// link; once it expires, switches permanently to the regular link/label.
-const PLAYBOOK_LIMITED_LABEL = "📖 Exclusive Offer: Get the Playbook ($19.99)";
-const PLAYBOOK_LIMITED_LINK = "https://www.thedadvibes.com/playbook-offer-safe-screen-time-database";
-const PLAYBOOK_REGULAR_LABEL = "Get the Safe Screen Time Playbook";
-const PLAYBOOK_REGULAR_LINK = "https://www.thedadvibes.com/database-offer-safe-screen-time-playbook";
-const PLAYBOOK_COUNTDOWN_MS = 24 * 60 * 60 * 1000;
-const PLAYBOOK_FIRST_SEEN_KEY = "stimscout:playbookFirstSeen";
+// Promo bar + top nav link, both versions: free Screen Time Reset webinar.
+const WEBINAR_LABEL = "Join Free Screen Time Reset Webinar";
+const WEBINAR_LINK = "https://thedadvibes.circle.so/c/live-calls/how-to-reset-your-family-s-screen-time-in-14-days-499647bc-4023-424e-84b7-a08ec7de9233";
 
-// Top nav, both versions. Opens in a new tab like the playbook links.
+// Top nav, both versions. Opens in a new tab like the webinar link.
 const COMMUNITY_LINK = "https://www.thedadvibes.com/products/communities/v2/safescreentimehub";
 
-function getPlaybookFirstSeen() {
-  try {
-    const stored = localStorage.getItem(PLAYBOOK_FIRST_SEEN_KEY);
-    if (stored) return Number(stored);
-    const now = Date.now();
-    localStorage.setItem(PLAYBOOK_FIRST_SEEN_KEY, String(now));
-    return now;
-  } catch {
-    // No storage access (private browsing, etc.) — countdown just restarts
-    // on every visit rather than the app crashing.
-    return Date.now();
-  }
-}
-
-function formatCountdown(ms) {
-  const totalSeconds = Math.floor(ms / 1000);
-  const hours = Math.floor(totalSeconds / 3600);
-  const minutes = Math.floor((totalSeconds % 3600) / 60);
-  const seconds = totalSeconds % 60;
-  const pad = (n) => String(n).padStart(2, "0");
-  return `${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
-}
-
-// Shared by the bottom bar (which shows the live countdown) and the top nav
-// link (which always reads "Get the Playbook" but must point at the right
-// URL) — both independently read the same localStorage timestamp, so they
-// never disagree about whether the offer has expired.
-function usePlaybookCountdown() {
-  const [firstSeen] = useState(getPlaybookFirstSeen);
-  const [now, setNow] = useState(Date.now());
-
-  useEffect(() => {
-    const interval = setInterval(() => setNow(Date.now()), 1000);
-    return () => clearInterval(interval);
-  }, []);
-
-  const msRemaining = Math.max(0, firstSeen + PLAYBOOK_COUNTDOWN_MS - now);
-  const expired = msRemaining <= 0;
-  return { msRemaining, expired };
-}
-
-function PlaybookBar() {
-  const { msRemaining, expired } = usePlaybookCountdown();
-
+function WebinarBar() {
   return (
     <div className="w-full text-center px-4" style={{ backgroundColor: "#5DCDFF", paddingTop: "13px", paddingBottom: "13px" }}>
       <a
-        href={expired ? PLAYBOOK_REGULAR_LINK : PLAYBOOK_LIMITED_LINK}
+        href={WEBINAR_LINK}
         target="_blank"
         rel="noopener noreferrer"
-        onClick={() => track("playbook_bar_clicked", { offer_expired: expired })}
+        onClick={() => track("webinar_clicked", { source: "bar" })}
         className="text-sm font-semibold underline underline-offset-2"
         style={{ color: "#000000" }}
       >
-        {expired ? PLAYBOOK_REGULAR_LABEL : `${PLAYBOOK_LIMITED_LABEL} - Ends in ${formatCountdown(msRemaining)}`}
+        {WEBINAR_LABEL}
       </a>
     </div>
   );
@@ -248,10 +199,8 @@ function RatingInfoModal({ onClose }) {
 }
 
 function TopNav() {
-  const { expired } = usePlaybookCountdown();
   const [mobileOpen, setMobileOpen] = useState(false);
   const [ratingModalOpen, setRatingModalOpen] = useState(false);
-  const playbookHref = expired ? PLAYBOOK_REGULAR_LINK : PLAYBOOK_LIMITED_LINK;
 
   const linkStyle = {
     color: TOKENS.ink,
@@ -263,14 +212,14 @@ function TopNav() {
   const navLinks = (
     <>
       <a
-        href={playbookHref}
+        href={WEBINAR_LINK}
         target="_blank"
         rel="noopener noreferrer"
-        onClick={() => track("playbook_bar_clicked", { offer_expired: expired, source: "nav" })}
+        onClick={() => track("webinar_clicked", { source: "nav" })}
         className={itemClass}
         style={linkStyle}
       >
-        Get the Playbook
+        {WEBINAR_LABEL}
       </a>
       <button
         onClick={() => {
@@ -1104,7 +1053,7 @@ export default function StimulationDatabase() {
       </main>
 
       <div className="fixed bottom-0 left-0 right-0 z-20 w-full">
-        <PlaybookBar />
+        <WebinarBar />
 
         {IS_FREE_MODE && (
           <div className="w-full border-t" style={{ backgroundColor: TOKENS.surface, borderColor: TOKENS.line }}>
